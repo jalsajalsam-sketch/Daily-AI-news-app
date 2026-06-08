@@ -1,0 +1,6 @@
+{
+  "name": "AI News Intelligence",
+  "description": "An AI-powered news intelligence assistant and brand builder for aspiring AI Product Managers. Read, analyze, and synthesize daily AI breakthroughs, and instantly generate engaging LinkedIn posts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
